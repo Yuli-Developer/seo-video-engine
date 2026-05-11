@@ -1,0 +1,9 @@
+.env
+*.pickle
+data/
+output/
+logs/
+__pycache__/
+*.pyc
+*.db
+client_secrets.json
